@@ -1,0 +1,17 @@
+# Python / editors
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.vscode/
+.DS_Store
+Thumbs.db
+# Generated scans and target lists
+output/
+# Vendor SDK and binaries are installed locally, not redistributed
+DobotDllType.py
+*.dll
+# Private local files
+.env
+*.log
